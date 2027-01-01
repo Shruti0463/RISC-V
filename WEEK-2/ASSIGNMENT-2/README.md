@@ -152,7 +152,8 @@ The supplied waveform screenshot shows the steady-state output values `$Z = 0x38
 
 The screenshot shows the TL-Verilog source code for roll number `24EG104B42`, together with the generated Makerchip pipeline diagram.
 
-![Makerchip code and simulation overview](images/CODE.webp)
+![Makerchip code and simulation overview]<img width="1920" height="1020" alt="CODE" src="https://github.com/user-attachments/assets/6414cf50-d76e-4e8c-922d-6559dd6b2b1d" />
+
 
 ### 6.2 Simulation Waveform
 
@@ -165,13 +166,15 @@ The waveform displays the input operands and calculated outputs. The observed st
 - `$Z = 0x38` (56)
 - `$Y = 0x268` (616)
 
-![Makerchip simulation waveform](images/WAVE_FORM.webp)
+![Makerchip simulation waveform]<img width="1920" height="1020" alt="WAVE_FORM" src="https://github.com/user-attachments/assets/5b81b295-408e-47e0-a927-a8bef3b90543" />
+
 
 ### 6.3 Pipeline Diagram
 
 The Makerchip diagram shows the `/top` module containing the `|calc` pipeline. The input signals enter at stage `@0`, and the arithmetic and output logic are represented at stage `@1`.
 
-![Makerchip pipeline diagram](images/DIAGRAM.webp)
+<img width="1920" height="1020" alt="DIAGRAM" src="https://github.com/user-attachments/assets/1008bba3-c76d-4430-a647-976e61cf5c77" />
+
 
 ## 7. Conclusion
 
